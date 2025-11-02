@@ -1,0 +1,1 @@
+{"uuid":"7813936b-d1c0-452c-b1e5-1ae039041155","name":"apiTests.RestFullCard","children":["b657ba5e-82b2-4280-8523-8994e1249298"],"befores":[{"name":"beforeClass","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1760296217292,"stop":1760296218003}],"afters":[],"links":[],"start":1760296217269,"stop":1760296220265}

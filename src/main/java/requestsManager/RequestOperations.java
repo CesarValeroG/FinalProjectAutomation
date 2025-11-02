@@ -56,7 +56,8 @@ public class RequestOperations {
                 given().contentType( ContentType.JSON).
                         log().uri().
                         when().get(endpointManager.getListsEndpoint()).
-                        andReturn();
+                        then().log().all().
+                        extract().response();
 
         Assert.assertEquals(200, response.getStatusCode());
         return getAllLists(response);
@@ -67,7 +68,9 @@ public class RequestOperations {
                 given().contentType( ContentType.JSON).
                         log().uri().
                         when().get(endpointManager.getInfoCard(idCard)).
-                        andReturn();
+                        then().log().all().
+                        extract().response();
+                        //andReturn();
         response.then().assertThat().statusCode(200);
         return getMap(response);
     }
